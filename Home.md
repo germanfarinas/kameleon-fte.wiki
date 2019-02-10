@@ -19,7 +19,5 @@ We analyzed specifically a process named Flux Transfer Event that occurs at the 
 
 A sample CDF file. CDF files from BATSRUS simulation are usually big (about 1-2GB). If you need the CDF files from our simulations (see paper), please contact us and we can facilitate it. 
 
-## 
-
 ### Source code
 [https://github.com/germafp/kameleon-fte](https://github.com/germafp/kameleon-fte)
